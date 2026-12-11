@@ -18,10 +18,12 @@ if not api_key:
 # Connect to Gemini
 client = genai.Client(api_key=api_key)
 
+umsg = input("Type Here...: ")
+
 # Send prompt to AI
 response = client.models.generate_content(
     model="gemini-3.8-flash",
-    contents="Do you know about Square company in bangladesh?.."
+    contents=umsg
 )
 
 # Print AI response
