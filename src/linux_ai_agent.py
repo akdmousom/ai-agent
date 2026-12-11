@@ -32,15 +32,18 @@ Your responsibilities:
 Always provide practical solutions.
 """
 
-umsg = input("Type Here...: ")
+usrquestion = input("Ask your question: ")
 
 # Send prompt to AI
 response = client.models.generate_content(
     model="gemini-3.8-flash",
-    contents=umsg
+    contents=usrquestion,
+    config={
+        "system_instruction": system_instruction
+    }
 )
 
 # Print AI response
-print(response.text)
+print("\nAI Agent:", response.text)
 
 client.close()
