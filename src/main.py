@@ -21,7 +21,7 @@ client = genai.Client(api_key=api_key)
 # Send prompt to AI
 response = client.models.generate_content(
     model="gemini-3.8-flash",
-    contents="You are a Linux Server Monitoring Assistant. Introduce yourself."
+    contents="Do you know about Square company in bangladesh?.."
 )
 
 # Print AI response
