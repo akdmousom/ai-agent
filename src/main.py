@@ -27,6 +27,6 @@ response = client.models.generate_content(
 )
 
 # Print AI response
-print(response.text)
+print("\n\nAI Response:", response.text)
 
 client.close()
